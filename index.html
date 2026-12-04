@@ -56,7 +56,7 @@ const CFG={
 const $=s=>document.querySelector(s),app=$("#app");
 let tab="read",ls={};
 const ss=(k,v)=>{try{return v===undefined?sessionStorage.getItem(k):sessionStorage.setItem(k,v)}catch(e){return null}};
-function login(){app.innerHTML=`<div class="box"><h1>كورس الإنجليزي A1</h1><p class="mu">اكتب اسم المستخدم وكلمة المرور التي أعطاك إياها المدرّس.</p>
+function login(){app.innerHTML=`<div class="box"><h1>كورس الإنجليزي A1</h1><p class="mu">اكتب اسم المستخدم وكلمة المرور.</p>
 <input id="u" type="text" placeholder="اسم المستخدم" autocomplete="username"><input id="p" type="password" placeholder="كلمة المرور" autocomplete="current-password">
 <p id="m" class="err" role="alert"></p><button id="go">دخول</button></div>`;
 const go=()=>{const u=$("#u").value.trim();if(CFG.users[u]&&CFG.users[u]===$("#p").value){ss("in","1");intro()}else $("#m").textContent="اسم المستخدم أو كلمة المرور غير صحيحة. حاول مرة أخرى."};
