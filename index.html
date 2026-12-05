@@ -3,95 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>كورس الإنجليزي A1</title>
+<title>4Steps English</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:#EAF1F2;--sf:#fff;--ink:#10303A;--mu:#5A727A;--ln:#CFDDE0;--br:#0B6E78;--bt:#fff;--ac:#E9A93B;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1B20;--sf:#14272D;--ink:#E6F0F2;--mu:#93AEB5;--ln:#25404A;--br:#3CB4BF;--bt:#06232A;--ac:#F0BE5E}}
-:root[data-theme="dark"]{--bg:#0D1B20;--sf:#14272D;--ink:#E6F0F2;--mu:#93AEB5;--ln:#25404A;--br:#3CB4BF;--bt:#06232A;--ac:#F0BE5E}
+:root{color-scheme:light dark;--bg:#EEF3F9;--sf:#fff;--ink:#0F2442;--mu:#5F7189;--ln:#D5DFEB;--nv:#0F2442;--bl:#2E86DE;--gr:#2FAE66;--gb:#DDF3E6;--gt:#1B7D47;--lk:#E4E8EE;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1424;--sf:#12223A;--ink:#E8EEF7;--mu:#9BB0CA;--ln:#243756;--nv:#07101F;--bl:#4DA3F0;--gr:#43C27C;--gb:#12382A;--gt:#6FDCA0;--lk:#1B2C47}}
+:root[data-theme="dark"]{--bg:#0A1424;--sf:#12223A;--ink:#E8EEF7;--mu:#9BB0CA;--ln:#243756;--nv:#07101F;--bl:#4DA3F0;--gr:#43C27C;--gb:#12382A;--gt:#6FDCA0;--lk:#1B2C47}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,sans-serif;line-height:1.8}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
-h1{font-size:1.9rem;font-weight:800;margin:0 0 6px}h2{font-size:1.3rem;margin:0 0 8px}h3{margin:0 0 6px;font-size:1.05rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,sans-serif;line-height:1.7}
+main{max-width:1100px;margin:0 auto;padding:22px 16px 48px}
+h1{font-size:1.7rem;font-weight:800;margin:6px 0 20px;text-align:center}h2{font-size:1.3rem;margin:0 0 10px}h3{font-size:1.05rem;margin:0 0 10px}
 p{margin:0 0 10px}.mu{color:var(--mu)}.en{direction:ltr;text-align:left;unicode-bidi:isolate}
-.box{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:18px;margin-bottom:14px}
-button,.btn{font:inherit;font-weight:600;background:var(--br);color:var(--bt);border:0;border-radius:10px;padding:9px 18px;cursor:pointer;text-decoration:none;display:inline-block}
-button.alt,.btn.alt{background:transparent;color:var(--br);border:1.5px solid var(--br)}
-button:disabled{opacity:.45;cursor:not-allowed}
-:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.hd{background:var(--nv);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:12px 20px}
+.brand{display:flex;align-items:center;gap:10px}.brand small{display:block;opacity:.75;font-size:.75rem}.brand b{font-size:1.1rem}
+.lg{font-weight:800;font-size:1.8rem;color:#38BDF8;letter-spacing:1px;direction:ltr}
+.pg{flex:1;min-width:160px}.pg small{display:block;font-size:.8rem}.bar{height:8px;border-radius:4px;background:rgba(255,255,255,.85);overflow:hidden}.bar i{display:block;height:100%;background:var(--gr)}
+.us{display:flex;align-items:center;gap:8px;font-size:.9rem}.av{width:34px;height:34px;border-radius:50%;background:#38BDF8;color:#07101F;display:grid;place-items:center;font-weight:800}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:9px;padding:8px 16px;cursor:pointer;text-decoration:none;display:inline-block;background:var(--nv);color:#fff}
+.blue{background:var(--bl);color:#fff}.out{background:transparent;border:1px solid #fff;color:#fff}
+.alt,.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ln)}
+.go{width:100%;background:var(--nv);color:#fff}.box .go{width:auto}
+button:disabled{opacity:.45;cursor:not-allowed}:focus-visible{outline:3px solid #F2B84B;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.cd{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:10px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.cd b{display:block;margin-bottom:8px}.s{text-align:center;padding:6px;border-radius:8px;background:var(--lk);color:var(--mu);font-weight:600}.s.d{background:var(--gb);color:var(--gt)}
+.box{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:20px;margin:14px 0}
 input[type=text],input[type=password]{font:inherit;width:100%;padding:10px 12px;border:1px solid var(--ln);border-radius:10px;background:var(--bg);color:var(--ink);margin-bottom:10px;direction:ltr;text-align:left}
-nav{display:flex;gap:6px;overflow-x:auto;margin:16px 0}
-nav button{background:var(--sf);color:var(--ink);border:1px solid var(--ln);white-space:nowrap}
-nav button[aria-selected=true]{background:var(--br);color:var(--bt);border-color:var(--br)}
-.err{color:#C0392B;font-weight:600}.ok{color:var(--br);font-weight:600}
-.steps{display:flex;gap:6px;margin:10px 0}.steps span{flex:1;height:6px;border-radius:3px;background:var(--ln)}.steps span.on{background:var(--ac)}
+.lgn{max-width:420px;margin:60px auto}.err{color:#C0392B;font-weight:600}.ok{color:var(--gt);font-weight:600}
+.steps{display:flex;gap:6px;margin:8px 0 14px}.steps span{flex:1;height:6px;border-radius:3px;background:var(--ln)}.steps span.on{background:var(--bl)}
 details{border-top:1px solid var(--ln);padding:10px 0}summary{cursor:pointer;font-weight:600}
-label{display:block;margin:4px 0}audio{width:100%;margin-top:10px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.hide{display:none}
+label{display:block;margin:4px 0}audio{width:100%;margin-top:10px}.pr{border-top:1px solid var(--ln);padding:12px 0}.hide{display:none}
 </style>
 </head>
 <body>
-<main id="app"></main>
+<div id="app"></div>
 <script>
-/* ===== عدّل هذا الجزء فقط: المستخدمون والروابط والدروس ===== */
+/* ===== عدّل هذا الجزء فقط ===== */
+const Q=[{q:"Question 1 (غيّر السؤال)",o:["A","B","C"],a:0},{q:"Question 2 (غيّر السؤال)",o:["A","B","C"],a:1}];
 const CFG={
   users:{bushra12:"33191228Mm"},
-  introVideo:"#",           // رابط فيديو التعريف (YouTube مثلاً)
-  linq:"#",                 // رابط LingQ للقراءة
-  grammar:[
-    {t:"أصوات الحروف (Letter sounds)",b:"كل حرف له اسم وله صوت. مثال: الحرف B اسمه «bee» وصوته /b/ مثل bag و book."},
-    {t:"الفرق بين A و An",b:"نستخدم <b class='en'>a</b> قبل الصوت الساكن: a book, a dog.<br>ونستخدم <b class='en'>an</b> قبل الصوت المتحرك: an apple, an egg."},
-    {t:"الفرق بين This و That",b:"<b class='en'>This</b> للشيء القريب: This is a pen.<br><b class='en'>That</b> للشيء البعيد: That is a car."},
-    {t:"الفرق بين These و Those",b:"<b class='en'>These</b> للأشياء القريبة (جمع): These are books.<br><b class='en'>Those</b> للأشياء البعيدة (جمع): Those are cars."}
-  ],
-  listening:[
-    {title:"Lesson 1 (مثال)",url:"#",quiz:[
-      {q:"Question 1 (غيّر السؤال)",o:["A","B","C"],a:0},
-      {q:"Question 2 (غيّر السؤال)",o:["A","B","C"],a:1}]}
-  ],
-  speaking:["Say your name: My name is …","Say where you are from: I am from …","Read: This is a book. That is a pen."]
+  introVideo:"#",   // رابط الفيديو التعريفي
+  read:[{t:"قراءة 1",url:"#"},{t:"قراءة 2",url:"#"},{t:"قراءة 3",url:"#"},{t:"قراءة 4",url:"#"}],   // روابط LingQ
+  gram:[
+    {t:"قواعد 1: أصوات الحروف",b:"كل حرف له اسم وله صوت. مثال: الحرف B اسمه «bee» وصوته /b/ مثل bag و book."},
+    {t:"قواعد 2: A / An",b:"نستخدم <b>a</b> قبل الصوت الساكن: a book, a dog.<br>ونستخدم <b>an</b> قبل الصوت المتحرك: an apple, an egg."},
+    {t:"قواعد 3: This / That",b:"<b>This</b> للشيء القريب: This is a pen.<br><b>That</b> للشيء البعيد: That is a car."},
+    {t:"قواعد 4: These / Those",b:"<b>These</b> للأشياء القريبة (جمع): These are books.<br><b>Those</b> للأشياء البعيدة (جمع): Those are cars."}],
+  listen:[1,2,3,4].map(n=>({t:"استماع "+n,url:"#",quiz:Q})),   // روابط Listening Time A1
+  speak:[
+    {t:"تحدث 1",p:["Say your name: My name is …"]},
+    {t:"تحدث 2",p:["Say where you are from: I am from …"]},
+    {t:"تحدث 3",p:["Read: This is a book. That is a pen."]},
+    {t:"تحدث 4",p:["Read: These are books. Those are cars."]}]
 };
-/* ============================================================ */
+/* ============================== */
 const $=s=>document.querySelector(s),app=$("#app");
-let tab="read",ls={};
+const TY=[["read","القراءة (Reading)"],["gram","القواعد (Grammar)"],["listen","الاستماع (Listening)"],["speak","التحدث (Speaking)"]];
+const SEQ=[];for(let k=0;k<4;k++)TY.forEach(t=>SEQ.push(t[0]+k));
+let user="",done=[];
+const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};
 const ss=(k,v)=>{try{return v===undefined?sessionStorage.getItem(k):sessionStorage.setItem(k,v)}catch(e){return null}};
-function login(){app.innerHTML=`<div class="box"><h1>كورس الإنجليزي A1</h1><p class="mu">اكتب اسم المستخدم وكلمة المرور.</p>
+const load=()=>{try{done=JSON.parse(ls("4s_"+user)||"[]")}catch(e){done=[]}};
+const status=id=>{if(done.includes(id))return"d";const i=SEQ.indexOf(id);return i===0||done.includes(SEQ[i-1])?"o":"l"};
+function login(){app.innerHTML=`<div class="box lgn"><h1>4Steps English</h1><p class="mu" style="text-align:center">اكتب اسم المستخدم وكلمة المرور.</p>
 <input id="u" type="text" placeholder="اسم المستخدم" autocomplete="username"><input id="p" type="password" placeholder="كلمة المرور" autocomplete="current-password">
-<p id="m" class="err" role="alert"></p><button id="go">دخول</button></div>`;
-const go=()=>{const u=$("#u").value.trim();if(CFG.users[u]&&CFG.users[u]===$("#p").value){ss("in","1");intro()}else $("#m").textContent="اسم المستخدم أو كلمة المرور غير صحيحة. حاول مرة أخرى."};
+<p id="m" class="err" role="alert"></p><button class="go" id="go" style="width:100%">دخول</button></div>`;
+const go=()=>{const u=$("#u").value.trim();if(CFG.users[u]&&CFG.users[u]===$("#p").value){user=u;ss("u4",u);load();dash()}else $("#m").textContent="اسم المستخدم أو كلمة المرور غير صحيحة."};
 $("#go").onclick=go;$("#p").onkeydown=e=>{if(e.key==="Enter")go()}}
-function intro(){app.innerHTML=`<div class="box"><h1>أهلاً بك في الكورس</h1><p>قبل أن تبدأ، شاهد الفيديو التعريفي. سأشرح لك فيه أهمية الكورس وكيف تستخدمه.</p>
-<p><a class="btn" href="${CFG.introVideo}" target="_blank" rel="noopener">شاهد الفيديو التعريفي</a></p><button class="alt" id="st">ابدأ الكورس</button></div>`;$("#st").onclick=home}
-function home(){app.innerHTML=`<div class="top"><h1>كورس الإنجليزي A1</h1><button class="alt" id="out">خروج</button></div>
-<nav role="tablist">${[["read","١. القراءة"],["gram","٢. القواعد"],["listen","٣. الاستماع"],["speak","٤. التحدث"]].map(x=>`<button role="tab" data-t="${x[0]}" aria-selected="${x[0]===tab}">${x[1]}</button>`).join("")}</nav><div id="v"></div>`;
-$("#out").onclick=()=>{ss("in","");login()};
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;home()});
-({read,gram,listen,speak})[tab]()}
-function read(){$("#v").innerHTML=`<div class="box"><h2>القراءة</h2><p>افتح النص على LingQ واقرأه، وانقر على الكلمات الجديدة لتعرف معناها.</p><a class="btn" href="${CFG.linq}" target="_blank" rel="noopener">افتح النص في LingQ</a></div>`}
-function gram(){$("#v").innerHTML=`<div class="box"><h2>القواعد</h2>${CFG.grammar.map(g=>`<details><summary>${g.t}</summary><p class="en" style="margin-top:8px">${g.b}</p></details>`).join("")}</div>`}
+function head(){const p=Math.round(done.length/16*100);return `<header class="hd"><div class="brand"><span class="lg">4S</span><div><b>4Steps English</b><small>طريقك من القراءة إلى التحدث</small></div></div><div class="pg"><small>تقدمك في الكورس: ${p}%</small><div class="bar"><i style="width:${p}%"></i></div></div><a class="btn blue" href="${CFG.introVideo}" target="_blank" rel="noopener">▶ الفيديو التعريفي</a><span class="us"><span class="av">${user[0].toUpperCase()}</span>أهلاً بك، ${user}!</span><button class="out" id="out">تسجيل الخروج</button></header>`}
+const bind=()=>{$("#out").onclick=()=>{ss("u4","");user="";login()}};
+function dash(){app.innerHTML=head()+`<main><h1>خطة الكورس: 16 ساعة (4 × 4)</h1><div class="grid">${TY.map((t,c)=>`<div><h3>${c+1}. ${t[1]}</h3>${CFG[t[0]].map((L,i)=>{const id=t[0]+i,s=status(id);return `<div class="cd"><b dir="auto">${L.t}</b>${s==="d"?'<div class="s d">مكتمل ✓</div>':s==="o"?`<button class="go" data-id="${id}">ابدأ الآن ←</button>`:'<div class="s">🔒 مغلق</div>'}</div>`}).join("")}</div>`).join("")}</div></main>`;
+bind();document.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>lesson(b.dataset.id))}
 const stepTxt=["١. استمع للمرة الأولى بدون مساعدة، ثم قيّم فهمك.","٢. استمع مرة ثانية مع الترجمة.","٣. استمع مرة ثالثة وكرر وراء المتحدث (Shadowing).","٤. استمع للمرة الأخيرة، ثم أجب عن الاختبار."];
-function listen(){$("#v").innerHTML=CFG.listening.map((L,i)=>{const s=ls[i]||0;
-let body=s<4?`<p>${stepTxt[s]}</p><p><a class="btn alt" href="${L.url}" target="_blank" rel="noopener">افتح الفيديو</a></p>`+
-(s===0?`<label>كم نسبة فهمك للفيديو؟ <b id="r${i}">50</b>%<input type="range" min="0" max="100" value="50" style="width:100%" oninput="document.getElementById('r${i}').textContent=this.value"></label>`:"")+
-`<button data-n="${i}">${s===3?"انتهيت، ابدأ الاختبار":"انتهيت، الخطوة التالية"}</button>`:
-`<h3>اختبار الفهم</h3>`+L.quiz.map((q,j)=>`<p class="en"><b>${q.q}</b></p>`+q.o.map((o,k)=>`<label class="en"><input type="radio" name="q${i}_${j}" value="${k}"> ${o}</label>`).join("")).join("")+`<p id="sc${i}" class="ok"></p><button data-c="${i}">تحقق من إجاباتي</button> <button class="alt" data-z="${i}">أعد الدرس</button>`;
-return `<div class="box"><h2 class="en">${L.title}</h2><div class="steps">${[0,1,2,3].map(n=>`<span class="${n<=s&&s<4||s>=4?"on":""}"></span>`).join("")}</div>${body}</div>`}).join("");
-document.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{ls[b.dataset.n]=(ls[b.dataset.n]||0)+1;listen()});
-document.querySelectorAll("[data-z]").forEach(b=>b.onclick=()=>{ls[b.dataset.z]=0;listen()});
-document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{const i=+b.dataset.c;let n=0;CFG.listening[i].quiz.forEach((q,j)=>{const c=document.querySelector(`input[name=q${i}_${j}]:checked`);if(c&&+c.value===q.a)n++});$("#sc"+i).textContent=`نتيجتك: ${n} من ${CFG.listening[i].quiz.length}`})}
-let rec,chunks,cur=null;
-function speak(){$("#v").innerHTML=`<div class="box"><h2>التحدث</h2><p class="mu">اضغط «سجّل» وتكلم، ثم استمع لصوتك. يمكنك الإعادة كم مرة تشاء.</p>${CFG.speaking.map((t,i)=>`<div style="border-top:1px solid var(--ln);padding:12px 0"><p class="en"><b>${t}</b></p>
-<button data-r="${i}">سجّل</button> <button class="alt" data-s="${i}" disabled>إيقاف</button> <span id="st${i}" class="mu"></span><audio id="au${i}" controls class="hide"></audio></div>`).join("")}</div>`;
-document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>start(+b.dataset.r));
-document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{if(rec&&rec.state==="recording")rec.stop()})}
-async function start(i){if(rec&&rec.state==="recording")return;const st=$("#st"+i);
-try{const s=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(s);chunks=[];cur=i;
-rec.ondataavailable=e=>chunks.push(e.data);
-rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());const a=$("#au"+i);a.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));a.classList.remove("hide");st.textContent="تم التسجيل. استمع، أو اضغط «سجّل» للإعادة.";document.querySelector(`[data-s="${i}"]`).disabled=true;document.querySelector(`[data-r="${i}"]`).textContent="أعد التسجيل"};
-rec.start();st.textContent="جارٍ التسجيل…";document.querySelector(`[data-s="${i}"]`).disabled=false}
-catch(e){st.innerHTML='<span class="err">لم يعمل الميكروفون. اسمح للمتصفح باستخدامه، أو افتح الموقع في متصفح آخر.</span>'}}
-ss("in")==="1"?home():login();
+function lesson(id){const ty=id.slice(0,-1),i=+id.slice(-1),L=CFG[ty][i];
+app.innerHTML=head()+`<main><button class="alt" id="bk">→ العودة لخطة الكورس</button><div class="box"><h2 dir="auto">${L.t}</h2><div id="lv"></div></div><div id="fin"></div></main>`;bind();$("#bk").onclick=dash;
+const fin=()=>{$("#fin").innerHTML=`<button class="go" id="dn" style="width:auto">أكملت الدرس ✓</button>`;$("#dn").onclick=()=>{if(!done.includes(id))done.push(id);ls("4s_"+user,JSON.stringify(done));dash()}};
+const V=$("#lv"),was=status(id)==="d";
+if(ty==="read"){V.innerHTML=`<p>افتح النص على LingQ واقرأه، وانقر على الكلمات الجديدة لتعرف معناها.</p><a class="btn blue" href="${L.url}" target="_blank" rel="noopener">افتح النص في LingQ</a>`;fin()}
+else if(ty==="gram"){V.innerHTML=`<p class="en">${L.b}</p>`;fin()}
+else if(ty==="listen"){let s=0;const r=()=>{
+V.innerHTML=`<div class="steps">${[0,1,2,3].map(n=>`<span class="${n<=s?"on":""}"></span>`).join("")}</div>`+(s<4?`<p>${stepTxt[s]}</p><p><a class="btn alt" href="${L.url}" target="_blank" rel="noopener">افتح الفيديو</a></p>`+(s===0?`<label>كم نسبة فهمك للفيديو؟ <b id="rv">50</b>%<input type="range" min="0" max="100" value="50" style="width:100%" oninput="document.getElementById('rv').textContent=this.value"></label>`:"")+`<button class="go" id="nx">${s===3?"انتهيت، ابدأ الاختبار":"انتهيت، الخطوة التالية"}</button>`:
+`<h3>اختبار الفهم</h3>`+L.quiz.map((q,j)=>`<p class="en"><b>${q.q}</b></p>`+q.o.map((o,k)=>`<label class="en"><input type="radio" name="q${j}" value="${k}"> ${o}</label>`).join("")).join("")+`<p id="sc" class="ok"></p><button class="go" id="ck">تحقق من إجاباتي</button> <button class="alt" id="rs">أعد الدرس</button>`);
+if(s<4)$("#nx").onclick=()=>{s++;r()};else{$("#rs").onclick=()=>{s=0;r()};$("#ck").onclick=()=>{let n=0;L.quiz.forEach((q,j)=>{const c=V.querySelector(`input[name=q${j}]:checked`);if(c&&+c.value===q.a)n++});$("#sc").textContent=`نتيجتك: ${n} من ${L.quiz.length}`;fin()}}};r();if(was)fin()}
+else{V.innerHTML=`<p class="mu">اضغط «سجّل» وتكلم، ثم استمع لصوتك. يمكنك الإعادة كم مرة تشاء.</p>`+L.p.map((t,j)=>`<div class="pr"><p class="en"><b>${t}</b></p><button class="go" data-r="${j}" style="width:auto">سجّل</button> <button class="alt" data-s="${j}" disabled>إيقاف</button> <span id="m${j}" class="mu"></span><audio id="au${j}" controls class="hide"></audio></div>`).join("");
+let rec,ch;if(was)fin();
+V.querySelectorAll("[data-r]").forEach(b=>b.onclick=async()=>{const j=b.dataset.r,m=$("#m"+j),sb=V.querySelector(`[data-s="${j}"]`);if(rec&&rec.state==="recording")return;
+try{const s=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(s);ch=[];rec.ondataavailable=e=>ch.push(e.data);
+rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());const a=$("#au"+j);a.src=URL.createObjectURL(new Blob(ch,{type:rec.mimeType}));a.classList.remove("hide");m.textContent="تم التسجيل. استمع، أو اضغط «أعد التسجيل».";sb.disabled=true;b.textContent="أعد التسجيل";fin()};
+rec.start();m.textContent="جارٍ التسجيل…";sb.disabled=false}catch(e){m.innerHTML='<span class="err">لم يعمل الميكروفون. اسمح للمتصفح باستخدامه.</span>'}});
+V.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{if(rec&&rec.state==="recording")rec.stop()})}}
+const su=ss("u4");if(su&&CFG.users[su]){user=su;load();dash()}else login();
 </script>
 </body>
 </html>
